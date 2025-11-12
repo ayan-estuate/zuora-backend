@@ -9,52 +9,181 @@ D:.
 |   pom.xml
 |   structure.txt
 |   
++---.idea
+|       .gitignore
+|       compiler.xml
+|       encodings.xml
+|       jarRepositories.xml
+|       misc.xml
+|       vcs.xml
+|       workspace.xml
+|       
 +---.mvn
 |   \---wrapper
 |           maven-wrapper.properties
 |           
-\---src
-    +---main
-    |   +---java
-    |   |   \---com
-    |   |       \---estuate
-    |   |           \---zuoraapp
-    |   |               |   ZuoraApplication.java
-    |   |               |   
-    |   |               +---client
-    |   |               |       ZuoraClient.java
-    |   |               |       
-    |   |               +---config
-    |   |               |       ZuoraConfig.java
-    |   |               |       
-    |   |               +---controller
-    |   |               |       AuthController.java
-    |   |               |       WorkflowController.java
-    |   |               |       
-    |   |               +---dto
-    |   |               |       AuthRequest.java
-    |   |               |       AuthResponse.java
-    |   |               |       WorkflowDetailDto.java
-    |   |               |       WorkflowDto.java
-    |   |               |       ZuoraTokenResponse.java
-    |   |               |       
-    |   |               +---exception
-    |   |               |       GlobalExceptionHandler.java
-    |   |               |       
-    |   |               +---security
-    |   |               |       JwtFilter.java
-    |   |               |       JwtUtil.java
-    |   |               |       SecurityConfig.java
-    |   |               |       
-    |   |               +---service
-    |   |               |       AuthService.java
-    |   |               |       ZuoraTokenService.java
-    |   |               |       ZuoraWorkflowService.java
-    |   |               |       
-    |   |               \---util
-    |   |                       AuditLogger.java
-    |   |                       
-    |   \---resources
-    |       |   application.yaml
-    |       |   logback-spring.xml
-
++---logs
+|       spring-2025-11-03.log
+|       spring-2025-11-05.log
+|       spring-2025-11-06.log
+|       spring-2025-11-07.log
+|       spring-2025-11-10.log
+|       spring-2025-11-11.log
+|       spring.log
+|       
++---src
+|   \---main
+|       +---java
+|       |   \---com
+|       |       \---estuate
+|       |           \---zuoraapp
+|       |               |   ZuoraApplication.java
+|       |               |   
+|       |               +---client
+|       |               |       ZuoraClient.java
+|       |               |       
+|       |               +---config
+|       |               |       ZuoraConfig.java
+|       |               |       
+|       |               +---controller
+|       |               |       AuthController.java
+|       |               |       HealthController.java
+|       |               |       WorkflowController.java
+|       |               |       
+|       |               +---dto
+|       |               |       ApiResponse.java
+|       |               |       AuthRequest.java
+|       |               |       AuthResponse.java
+|       |               |       SignupRequest.java
+|       |               |       UserDto.java
+|       |               |       WorkflowDetailDto.java
+|       |               |       WorkflowDto.java
+|       |               |       ZuoraTokenResponse.java
+|       |               |       
+|       |               +---exception
+|       |               |       AppException.java
+|       |               |       GlobalExceptionHandler.java
+|       |               |       
+|       |               +---model
+|       |               |       User.java
+|       |               |       
+|       |               +---repository
+|       |               |       UserRepository.java
+|       |               |       
+|       |               +---security
+|       |               |       JwtFilter.java
+|       |               |       JwtUtil.java
+|       |               |       SecurityConfig.java
+|       |               |       
+|       |               +---service
+|       |               |       AuthService.java
+|       |               |       UserService.java
+|       |               |       ZuoraTokenService.java
+|       |               |       ZuoraWorkflowService.java
+|       |               |       
+|       |               \---util
+|       |                       ApiPaths.java
+|       |                       AuditLogger.java
+|       |                       SecurityConstants.java
+|       |                       
+|       \---resources
+|           |   application.yaml
+|           |   logback-spring.xml
+|           |   
+|           \---db
+|               \---migration
+|                       V1__init.sql
+|                       
+\---target
+    +---classes
+    |   |   application.yaml
+    |   |   logback-spring.xml
+    |   |   
+    |   +---com
+    |   |   \---estuate
+    |   |       \---zuoraapp
+    |   |           |   ZuoraApplication.class
+    |   |           |   
+    |   |           +---client
+    |   |           |       ZuoraClient.class
+    |   |           |       
+    |   |           +---config
+    |   |           |       ZuoraConfig.class
+    |   |           |       
+    |   |           +---controller
+    |   |           |       AuthController.class
+    |   |           |       HealthController.class
+    |   |           |       WorkflowController.class
+    |   |           |       
+    |   |           +---dto
+    |   |           |       ApiResponse$ApiResponseBuilder.class
+    |   |           |       ApiResponse.class
+    |   |           |       AuthRequest$AuthRequestBuilder.class
+    |   |           |       AuthRequest.class
+    |   |           |       AuthResponse$AuthResponseBuilder.class
+    |   |           |       AuthResponse.class
+    |   |           |       SignupRequest$SignupRequestBuilder.class
+    |   |           |       SignupRequest.class
+    |   |           |       UserDto$UserDtoBuilder.class
+    |   |           |       UserDto.class
+    |   |           |       WorkflowDetailDto.class
+    |   |           |       WorkflowDto.class
+    |   |           |       ZuoraTokenResponse.class
+    |   |           |       
+    |   |           +---exception
+    |   |           |       AppException.class
+    |   |           |       GlobalExceptionHandler.class
+    |   |           |       
+    |   |           +---model
+    |   |           |       User$UserBuilder.class
+    |   |           |       User.class
+    |   |           |       
+    |   |           +---repository
+    |   |           |       UserRepository.class
+    |   |           |       
+    |   |           +---security
+    |   |           |       JwtFilter.class
+    |   |           |       JwtUtil.class
+    |   |           |       SecurityConfig.class
+    |   |           |       
+    |   |           +---service
+    |   |           |       AuthService.class
+    |   |           |       UserService.class
+    |   |           |       ZuoraTokenService.class
+    |   |           |       ZuoraWorkflowService.class
+    |   |           |       
+    |   |           \---util
+    |   |                   ApiPaths.class
+    |   |                   SecurityConstants.class
+    |   |                   
+    |   \---db
+    |       \---migration
+    |               V1__init.sql
+    |               
+    +---generated-sources
+    |   \---annotations
+    +---generated-test-sources
+    |   \---test-annotations
+    +---maven-status
+    |   \---maven-compiler-plugin
+    |       +---compile
+    |       |   \---default-compile
+    |       |           createdFiles.lst
+    |       |           inputFiles.lst
+    |       |           
+    |       \---testCompile
+    |           \---default-testCompile
+    |                   createdFiles.lst
+    |                   inputFiles.lst
+    |                   
+    +---surefire-reports
+    |       2025-10-31T11-14-08_414.dumpstream
+    |       com.estuate.zuoraapp.ZuoraApplicationTests.txt
+    |       TEST-com.estuate.zuoraapp.ZuoraApplicationTests.xml
+    |       
+    \---test-classes
+        \---com
+            \---estuate
+                \---zuoraapp
+                        ZuoraApplicationTests.class
+                        

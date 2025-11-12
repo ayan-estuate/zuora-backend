@@ -11,7 +11,8 @@ import org.springframework.stereotype.Service;
 
 import java.util.Map;
 
-@Service @RequiredArgsConstructor
+@Service
+@RequiredArgsConstructor
 public class AuthService {
 
     private final UserService userService;

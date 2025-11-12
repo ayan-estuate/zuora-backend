@@ -7,11 +7,14 @@ import com.estuate.zuoraapp.model.User;
 import com.estuate.zuoraapp.repository.UserRepository;
 import com.estuate.zuoraapp.util.SecurityConstants;
 import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
-@Service @RequiredArgsConstructor
+@Service
+@RequiredArgsConstructor
+@Slf4j
 public class UserService {
 
     private final UserRepository users;
@@ -29,6 +32,7 @@ public class UserService {
                 .zuoraApproverId(req.getZuoraApproverId())
                 .build();
         user = users.save(user);
+        log.info("{}", user);
         return toDto(user);
     }
 

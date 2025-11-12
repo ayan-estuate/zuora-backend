@@ -15,10 +15,14 @@ public class ZuoraTokenService {
 
     private final WebClient webClient;
 
-    @Value("${zuora.base-url}") private String baseUrl;
-    @Value("${zuora.client-id}") private String clientId;
-    @Value("${zuora.client-secret}") private String clientSecret;
-    @Value("${zuora.token-path}") private String tokenPath;
+    @Value("${zuora.base-url}")
+    private String baseUrl;
+    @Value("${zuora.client-id}")
+    private String clientId;
+    @Value("${zuora.client-secret}")
+    private String clientSecret;
+    @Value("${zuora.token-path}")
+    private String tokenPath;
 
     private String token;
     private Instant expiryTime;

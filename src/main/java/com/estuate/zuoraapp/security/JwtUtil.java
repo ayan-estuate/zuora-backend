@@ -33,8 +33,12 @@ public class JwtUtil {
     }
 
     public boolean validate(String token) {
-        try { parse(token); return true; }
-        catch (JwtException e) { return false; }
+        try {
+            parse(token);
+            return true;
+        } catch (JwtException e) {
+            return false;
+        }
     }
 
     public String subject(String token) {
